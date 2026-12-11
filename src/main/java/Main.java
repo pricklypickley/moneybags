@@ -1,6 +1,4 @@
 import java.io.IOException;
-import java.net.UnknownHostException;
-import java.util.Arrays;
 
 public class Main {
 
@@ -35,6 +33,9 @@ public class Main {
                 }
 
             } else {
+                if (config[0].equals("lh")) {
+                    config[0] = "localhost";
+                }
                 initializeClient(config[0], Server.DEFAULT_PORT);
             }
         }
