@@ -1,4 +1,7 @@
 import java.io.IOException;
+/**
+ * I wrote all of this by hand, no AI, except the Duplexer class. I got it from a college course, and I don't know who wrote it.
+ */
 
 public class Main {
 
