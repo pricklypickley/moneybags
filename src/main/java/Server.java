@@ -25,19 +25,19 @@ public class Server {
     }
 
 
-    public static void main(String[] args) throws IOException {
-        try(ServerSocket serverSocket = new ServerSocket(11254)) {
-            System.out.println("started");
-            while (true) {
-                Socket clientSocket = serverSocket.accept();
-                System.out.println("client connected");
-                ClientHandler clientHandler = new ClientHandler(clientSocket);
-                Thread clientThread = new Thread(clientHandler);
-                clientThread.start();
-
-            }
-        } catch (Exception ignored) {
-
-        }
-    }
+//    public static void main(String[] args) throws IOException {
+//        try(ServerSocket serverSocket = new ServerSocket(11254)) {
+//            System.out.println("started");
+//            while (true) {
+//                Socket clientSocket = serverSocket.accept();
+//                System.out.println("client connected");
+//                ClientHandler clientHandler = new ClientHandler(clientSocket);
+//                Thread clientThread = new Thread(clientHandler);
+//                clientThread.start();
+//
+//            }
+//        } catch (Exception ignored) {
+//
+//        }
+//    }
 }
