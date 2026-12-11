@@ -10,4 +10,9 @@ public class ClientHandler extends Duplexer implements Runnable {
     public void run() {
         System.out.println("client handled");
     }
+
+    @Override
+    public void send(String message) {
+        super.send(message);
+    }
 }
